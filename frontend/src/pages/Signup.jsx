@@ -28,7 +28,7 @@ function Signup() {
     <div className="min-h-screen flex flex-col justify-center items-center bg-background px-4 bold-typography">
       <div className="mb-6">
         <img
-          src={import.meta.env.VITE_BRAND_LOGO || '/brand-logo.png'}
+          src='brand-logo.png'
           alt="AInsight"
           className="h-12 w-auto select-none"
         />

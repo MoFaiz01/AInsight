@@ -135,8 +135,8 @@ function Home() {
             <div className="glass rounded-xl px-4 py-4 flex items-center justify-center hover-lift">
               <img src={initechLogo} alt="Initech" className="h-8" />
             </div>
-            <div className="glass rounded-xl px-4 py-4 flex items-center justify-center text-muted-foreground tracking-widest hover-lift">
-              YOUR LOGO
+            <div className="glass rounded-xl px-4 py-4 flex items-center justify-center hover-lift">
+              <img src="/brand-logo.png" alt="AInsight" className="h-8" />
             </div>
           </div>
         </div>
